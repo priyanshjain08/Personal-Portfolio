@@ -770,9 +770,14 @@ header {
     --c: var(--ink);
 }
 
+
 /* arch-shaped icon badge (Font Awesome glyph drawn with ::after, no extra HTML) */
 .assignment-top::after {
     content: "\f1c9";
+
+/* Font Awesome project icon badge */
+.assignment-top > i {
+
     position: absolute;
     left: 24px;
     bottom: -28px;
@@ -783,13 +788,17 @@ header {
     border-radius: 30px 30px 10px 10px;
     background: var(--white);
     color: var(--ic, var(--c));
+
     font-family: "Font Awesome 7 Free", "Font Awesome 6 Free", "Font Awesome 5 Free";
     font-weight: 900;
+
+
     font-size: 1.5rem;
     line-height: 1;
     box-shadow: 0 10px 20px -10px rgba(14, 27, 77, .5);
     transition: transform .4s var(--ease);
 }
+
 
 .t2::after {
     content: "\f53f";
@@ -812,6 +821,9 @@ header {
 }
 
 .assignment-cards:hover .assignment-top::after {
+
+.assignment-cards:hover .assignment-top > i {
+
     transform: translateY(-6px);
 }
 
@@ -1748,3 +1760,4 @@ body.booting>section *::after {
     background: rgba(30, 64, 216, .1);
     color: var(--cobalt);
 }
+}}

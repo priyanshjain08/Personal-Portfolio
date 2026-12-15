@@ -1,7 +1,13 @@
 {
   "projects": {
+<<<<<<< HEAD
     "default": "priyansh-jain-08-portfolio",
     "portfolio": "pj-portfolio-08"
+=======
+    "default": "pj-portfolio-08",
+    "portfolio": "priyansh-jain-08-portfolio",
+    "pj-portfolio": "pj-portfolio-08"
+>>>>>>> 90689ed (Add files)
   },
   "targets": {},
   "etags": {}
