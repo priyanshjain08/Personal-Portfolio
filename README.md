@@ -96,6 +96,8 @@ The projects page currently showcases examples such as:
 - Alex Tepito
 - Advertisement
 - Interactive Card
+- Profile Card
+- Tech Event Banner
 
 Each project is available from its corresponding card on the **Projects** page.
 
