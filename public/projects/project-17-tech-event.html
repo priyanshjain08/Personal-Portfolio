@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech Fest 2026</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .hero {
+            width: 100%;
+            height: 100vh;
+            min-height: 0;
+            overflow: hidden;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        /* Main Section */
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(110deg, #3478e8, #7950c6);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+
+            padding: 30px 20px;
+        }
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+
+            /* Reference-style animated multi-colour gradient */
+            background: linear-gradient(-50deg,
+                    lightpink,
+                    #e73c7e,
+                    #6055f8,
+                    #2376d5,
+                    #69bff1);
+            background-size: 500% 500%;
+            animation: moveGradient 5s ease-in-out infinite;
+        }
+
+        @keyframes moveGradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Decorative Circles */
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .circle-one {
+            width: 350px;
+            height: 350px;
+            top: -90px;
+            left: -90px;
+        }
+
+        .circle-two {
+            width: 420px;
+            height: 420px;
+            bottom: -190px;
+            right: -110px;
+        }
+
+        /* Main Content */
+
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 6px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 82px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .description {
+            color: white;
+            font-size: 16px;
+            margin-bottom: 26px;
+        }
+
+        /* Countdown Section */
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 28px;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            width: 90px;
+            height: 89px;
+
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+
+            border-radius: 18px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            backdrop-filter: blur(10px);
+        }
+
+        .time-box h2 {
+            color: white;
+            font-size: 29px;
+            font-weight: 700;
+        }
+
+        .time-box span {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 9px;
+            letter-spacing: 1px;
+            margin-top: 2px;
+        }
+
+        /* Event Information */
+
+        .event-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .info {
+            background: #fff;
+            color: #315b57;
+
+            padding: 12px 18px;
+            border-radius: 30px;
+
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* Event Started Message */
+
+        .started {
+            color: #b4f18d;
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 28px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            h1 {
+                font-size: 55px;
+            }
+
+            .subtitle {
+                font-size: 11px;
+            }
+
+            .circle-one {
+                width: 250px;
+                height: 250px;
+            }
+
+            .circle-two {
+                width: 300px;
+                height: 300px;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .description {
+                font-size: 14px;
+            }
+
+            .time-box {
+                width: 75px;
+                height: 80px;
+            }
+
+            .time-box h2 {
+                font-size: 25px;
+            }
+
+            .info {
+                font-size: 10px;
+                padding: 10px 14px;
+            }
+
+            .countdown {
+                gap: 8px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <!-- Decorative Circles -->
+
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+
+
+        <!-- Main Content -->
+
+        <div class="content">
+
+            <p class="subtitle">ANNUAL EVENT</p>
+
+            <h1>Tech Fest 2027</h1>
+
+            <p class="description">
+                Coding, Design & Creativity
+            </p>
+
+
+            <!-- Countdown Timer -->
+
+            <div class="countdown" id="countdown">
+
+                <div class="time-box">
+                    <h2 id="days">00</h2>
+                    <span>DAYS</span>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="hours">00</h2>
+                    <span>HOURS</span>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="minutes">00</h2>
+                    <span>MINUTES</span>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="seconds">00</h2>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+
+            <!-- Event Details -->
+
+            <div class="event-info">
+
+                <div class="info">
+                    20 Jan 2027
+                </div>
+
+                <div class="info">
+                    10:00 AM
+                </div>
+
+                <div class="info">
+                    Main Auditorium
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript Countdown -->
+
+    <script>
+
+        // Set Event Date and Time
+
+        const eventDate = new Date("January 20, 2027 10:00:00").getTime();
+
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+
+            const difference = eventDate - now;
+
+
+            // Check if Event Has Started
+
+            if (difference <= 0) {
+
+                document.getElementById("countdown").innerHTML =
+                    '<p class="started">Event Started!</p>';
+
+                return;
+
+            }
+
+
+            // Calculate Remaining Time
+
+            const days = Math.floor(
+                difference / (1000 * 60 * 60 * 24)
+            );
+
+            const hours = Math.floor(
+                (difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+
+            const minutes = Math.floor(
+                (difference % (1000 * 60 * 60)) / (1000 * 60)
+            );
+
+            const seconds = Math.floor(
+                (difference % (1000 * 60)) / 1000
+            );
+
+
+            // Display Countdown
+
+            document.getElementById("days").innerHTML =
+                String(days).padStart(2, '0');
+
+            document.getElementById("hours").innerHTML =
+                String(hours).padStart(2, '0');
+
+            document.getElementById("minutes").innerHTML =
+                String(minutes).padStart(2, '0');
+
+            document.getElementById("seconds").innerHTML =
+                String(seconds).padStart(2, '0');
+
+        }
+
+
+        // Run Countdown Immediately
+
+        updateCountdown();
+
+
+        // Update Every Second
+
+        const countdownInterval = setInterval(() => {
+
+            updateCountdown();
+
+            if (new Date().getTime() >= eventDate) {
+                clearInterval(countdownInterval);
+            }
+
+        }, 1000);
+
+    </script>
+
+</body>
+
+</html>
+```

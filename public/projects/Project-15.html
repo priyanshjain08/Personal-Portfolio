@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasta-Card</title>
+    <style>
+        :root {
+            --accent: #f28c28;
+            --accent-soft: #fff0df;
+            --text: #292929;
+            --muted: #777;
+            --line: #e7e1da;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 15px;
+            background: radial-gradient(circle at top, #fff6d0, #ffe3ae);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            color: var(--text);
+            line-height: 1.4;
+        }
+
+        .con {
+            width: min(100%, 380px);
+            background-color: white;
+            border-radius: 22px;
+            overflow: hidden;
+        }
+
+        .con:hover {
+            box-shadow: 0 16px 34px rgba(90, 66, 32, 0.18);
+            transform: translateY(-5px);
+        }
+
+        .image {
+            background-image: url("https://img.magnific.com/free-photo/penne-pasta-tomato-sauce-with-chicken-tomatoes-wooden-table_2829-19744.jpg?semt=ais_hybrid&w=740&q=80");
+            background-size: cover;
+            background-position: center;
+            height: 220px;
+            width: 100%;
+        }
+
+        .content {
+            padding: 24px 26px 28px;
+        }
+
+        h3 {
+            font-size: clamp(1.45rem, 4vw, 1.7rem);
+            line-height: 1.2;
+            letter-spacing: -0.03em;
+            margin-bottom: 5px;
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 0.88rem;
+            margin-bottom: 22px;
+        }
+
+        h4 {
+            font-size: 1.02rem;
+            font-weight: 700;
+            margin: 18px 0 10px;
+            letter-spacing: 0.01em;
+        }
+
+        ul.Ingredients {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.Ingredients li {
+            display: block;
+            padding: 9px 0;
+            border-bottom: 1px dashed var(--line);
+            font-size: 0.94rem;
+        }
+
+        ul.Ingredients label {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        input[type="checkbox"] {
+            accent-color: var(--accent);
+            width: 16px;
+            height: 16px;
+            margin-top: 4px;
+            flex: 0 0 auto;
+            cursor: pointer;
+        }
+
+        ul.Ingredients span {
+            padding: 0;
+        }
+
+        input:checked+span {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        ol {
+            list-style: none;
+            padding: 0;
+            counter-reset: recipe-step;
+        }
+
+        ol li {
+            counter-increment: recipe-step;
+            display: block;
+            position: relative;
+            min-height: 42px;
+            padding: 3px 0 12px 48px;
+            margin: 0 0 8px;
+            font-size: 0.94rem;
+            line-height: 1.5;
+        }
+
+        ol li::before {
+            content: counter(recipe-step);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: #fff;
+            font-size: 0.9rem;
+            font-weight: 700;
+            line-height: 1;
+            accent-color: var(--accent);
+        }
+
+        @media (max-width: 420px) {
+            body {
+                padding: 18px 12px;
+            }
+
+            .con {
+                min-height: 0;
+            }
+
+            .image {
+                height: 190px;
+            }
+
+            .content {
+                padding: 21px 20px 24px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .con {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="con">
+        <div class="image">
+        </div>
+        <div class="content">
+            <h3>Vegetable Pasta</h3>
+            <p class="meta">Serves 2 · Meal</p>
+            <h4>Ingredients</h4>
+            <ul class="Ingredients">
+                <li><label><input type="checkbox"><span>2 bowl boiled pasta</span></label></li>
+                <li><label><input type="checkbox"><span>chopped vegetables</span></label></li>
+                <li><label><input type="checkbox"><span>2 tbsp olive oil</span></label></li>
+                <li><label><input type="checkbox"><span>salt & pepper</span></label></li>
+            </ul>
+            <h4>Steps</h4>
+            <ol>
+                <li>Boil the pasta until it's tender</li>
+                <li>Saute the chopped vegetables</li>
+                <li>Mix Pasta in veggies and prinkle salt and pepper</li>
+            </ol>
+        </div>
+    </div>
+</body>
+
+</html>
